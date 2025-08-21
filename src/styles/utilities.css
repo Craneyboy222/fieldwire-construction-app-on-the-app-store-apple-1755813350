@@ -1,0 +1,36 @@
+/* Utility styles */
+.flex-center {
+  @apply flex items-center justify-center;
+}
+
+.grid-cols-2 {
+  @apply grid grid-cols-2 gap-4;
+}
+
+.grid-cols-3 {
+  @apply grid grid-cols-3 gap-4;
+}
+
+.text-overflow-ellipsis {
+  @apply overflow-hidden whitespace-nowrap overflow-ellipsis;
+}
+
+.border-rounded {
+  @apply border border-gray-300 rounded;
+}
+
+.mt-8 {
+  @apply mt-8;
+}
+
+.mb-8 {
+  @apply mb-8;
+}
+
+.mt-16 {
+  @apply mt-16;
+}
+
+.mb-16 {
+  @apply mb-16;
+}

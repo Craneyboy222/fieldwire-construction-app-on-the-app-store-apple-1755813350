@@ -1,0 +1,36 @@
+/* Theme styles */
+:root {
+  --primary-color: #1D4ED8;
+  --secondary-color: #9333EA;
+  --accent-color: #F59E0B;
+  --background-color: #F3F4F6;
+  --text-color: #1F2937;
+}
+
+.dark-mode {
+  --primary-color: #2563EB;
+  --secondary-color: #8B5CF6;
+  --accent-color: #D97706;
+  --background-color: #111827;
+  --text-color: #F9FAFB;
+}
+
+body.dark-mode {
+  @apply bg-gray-900 text-gray-100;
+}
+
+.dark-mode a {
+  @apply text-indigo-400 hover:text-indigo-600;
+}
+
+.dark-mode .card {
+  @apply bg-gray-800;
+}
+
+.dark-mode .card-header, .dark-mode .card-footer {
+  @apply bg-gray-700;
+}
+
+.dark-mode .modal-content {
+  @apply bg-gray-800;
+}

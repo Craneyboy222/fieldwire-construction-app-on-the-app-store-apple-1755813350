@@ -1,0 +1,11 @@
+{
+  "capabilities": [
+    "naturalLanguageProcessing",
+    "dataAnalysis",
+    "predictiveModeling"
+  ],
+  "integrations": {
+    "googleAnalytics": true,
+    "slack": true
+  }
+}

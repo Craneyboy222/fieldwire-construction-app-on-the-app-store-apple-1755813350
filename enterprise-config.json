@@ -1,0 +1,14 @@
+{
+  "security": {
+    "encryption": "AES-256",
+    "oauth": "OAuth 2.0"
+  },
+  "performance": {
+    "caching": "Redis",
+    "cdn": "CloudFront"
+  },
+  "scalability": {
+    "loadBalancer": "AWS ELB",
+    "autoscaling": "enabled"
+  }
+}

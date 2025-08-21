@@ -1,0 +1,55 @@
+/* Performance configuration */
+
+# CDN Configuration - example for AWS CloudFront
+cdn:
+  provider: 'AWS CloudFront'
+  distribution_id: 'YOUR_DISTRIBUTION_ID'
+  origin:
+    domain_name: 'YOUR_BUCKET_NAME.s3.amazonaws.com'
+
+# Load Balancer Configuration - example for AWS Elastic Load Balancing
+load_balancer:
+  provider: 'AWS ELB'
+  name: 'MY_LOAD_BALANCER'
+  instances:
+    - instance_id: 'i-1234567890abcdef0'
+  health_check:
+    interval: 30
+    timeout: 5
+    healthy_threshold: 2
+    unhealthy_threshold: 2
+
+# Auto-scaling Configuration - example for AWS Auto Scaling
+auto_scaling:
+  group_name: 'MY_AUTO_SCALING_GROUP'
+  launch_configuration_name: 'MY_LAUNCH_CONFIGURATION'
+  min_size: 1
+  max_size: 10
+  desired_capacity: 2
+  scaling_policies:
+    - name: 'ScaleUpPolicy'
+      adjustment_type: 'ChangeInCapacity'
+      scaling_adjustment: 1
+      cooldown: 300
+    - name: 'ScaleDownPolicy'
+      adjustment_type: 'ChangeInCapacity'
+      scaling_adjustment: -1
+      cooldown: 300
+
+# Performance Monitoring - example for Prometheus
+monitoring:
+  provider: 'Prometheus'
+  scrape_interval: '15s'
+  targets:
+    - job_name: 'webapp'
+      static_configs:
+        - targets: ['localhost:3000']
+
+# Performance Testing - example for Apache JMeter
+performance_testing:
+  tool: 'Apache JMeter'
+  test_plan: 'test_plan.jmx'
+  parameters:
+    threads: 100
+    ramp_up: 60
+    duration: 600
